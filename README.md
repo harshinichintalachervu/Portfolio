@@ -28,4 +28,5 @@ An independent team prototype focused on aviation voice analysis, transcription,
 
 ## Contact
 
+- [LinkedIn](https://www.linkedin.com/in/harshini-chintalachervu/)
 - [GitHub](https://github.com/harshinichintalachervu)
